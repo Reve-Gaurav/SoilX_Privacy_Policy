@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoilX Privacy Policy</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; padding: 20px; max-width: 800px; margin: auto; }
+        h1, h2 { color: #2c3e50; }
+        p { margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <h1>Privacy Policy for SoilX</h1>
+    <p><strong>Last updated:</strong> October 4, 2025</p>
+    <p><strong>Reve Nano-Science</strong> built the <strong>SoilX</strong> app to collect soil data from Bluetooth-enabled soil probes. This SERVICE is provided as is.</p>
+
+    <h2>1. Information Collection and Use</h2>
+    <p>SoilX collects soil sensor data and device location to provide accurate soil analysis. This data is securely stored on our servers. No personal identifiers such as name, email, contacts, or messages are collected.</p>
+
+    <h2>2. Permissions Used</h2>
+    <p>The app uses Bluetooth permissions to communicate with soil probes, location permissions to associate data with geographic locations, internet to send data, and storage permissions to save logs locally.</p>
+
+    <h2>3. Data Sharing and Storage</h2>
+    <p>Collected soil and location data are stored securely on our servers and not shared with third parties. All communication is encrypted.</p>
+
+    <h2>4. Children’s Privacy</h2>
+    <p>SoilX is not designed for children under 13, and no data is knowingly collected from children.</p>
+
+    <h2>5. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Updates will appear on this page with a revised “Last Updated” date.</p>
+
+    <h2>6. Contact Us</h2>
+    <p>If you have questions about this Privacy Policy, contact us at: <a href="mailto:info@reveautomation.com">info@reveautomation.com</a></p>
+</body>
+</html>
